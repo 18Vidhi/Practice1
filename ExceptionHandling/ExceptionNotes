@@ -1,0 +1,9 @@
+//lang is a class containing data types like String, Character, System, Long, Double etc
+//ArithmeticException : / by zero
+//throw - it is used to throw and error forcefully , we can also create our own message to throw
+//CustomException - used for custom exceptions in code. It can also run without try and catch block
+//Finally block will always run , or show error
+//throws - It is a method signature. It is not only for main method. to make the programmar aware about the exceptions in the program.
+           //It can also be removed from code , this wont give any error.
+           //throws can also work without try and catch block also
+

@@ -1,0 +1,10 @@
+Class : 
+Attributes 
+Methods (Concrete method , Abstract method)
+
+Concrete method - have method body
+Abstract method - Does not have method body
+
+Interface : 
+Set:
+Set , NavigableSet (more methods, and functionalities) , SortedSet
